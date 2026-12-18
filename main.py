@@ -7,6 +7,16 @@ CARTES_VALIDES = {"0", "1", "2", "3", "5", "8", "13", "20", "40", "100", "?", "c
 
 
 def creer_partie(joueurs: list[str]) -> dict:
+    """
+    Description : 
+    initialise une nouvelle partie de planning poker
+    Paramètres : 
+    joueurs (liste des pseudos des joueurs)
+    Retour : 
+    dictionnaire qui contient les joueurs et l'index du joueur courant
+    Décision de R2 : 
+    aucune ligne directement associée dans le tableau R2
+    """
     if len(joueurs) < 2:
         raise ValueError("Il faut au moins 2 joueurs.")
     return {
@@ -16,6 +26,16 @@ def creer_partie(joueurs: list[str]) -> dict:
 
 
 def charger_backlog(chemin_fichier: str) -> dict:
+    """
+    Description : 
+    charger le backlog depuis un fichier JSON et vérifier qu'il contient des fonctionnalités
+    Paramètres : 
+    chemin_fichier (chemin vers le fichier JSON)
+    Retour : 
+    dictionnaire qui contient les données du backlog
+    Décision de R2 : 
+    aucune ligne directement associée dans le tableau R2
+    """
     if not os.path.exists(chemin_fichier):
         raise FileNotFoundError(f"Le fichier '{chemin_fichier}' n'existe pas.")
 

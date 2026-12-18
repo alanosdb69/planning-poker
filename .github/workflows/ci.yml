@@ -1,35 +1,52 @@
-#Nom du workflow 
+#Nom du workflow
 name: CI
 
-#On lance la vérification à chaque push ou pull request sur la branche main
+#Déclenchement à chaque push ou pull request sur main
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
 
-#GitHub autorise le lancement de l'application 
+#Autorisations du workflow
 permissions:
   contents: read
 
-#On liste les tests à faire
+#Définition des tâches
 jobs:
   test:
-    #On utilise un serveur linux pour lancer les tests 
+    #Utilisation d'un serveur Linux
     runs-on: ubuntu-latest
 
-    #On exécute les tests sur le serveur
+    #Étapes du pipeline
     steps:
-      # On récupère le code source de notre dépôt GitHub
+      #Récupération du code source
       - uses: actions/checkout@v4
 
-      # On installe Python 3.12 sur le serveur
+      #Installation de Python 3.12
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      # On installe les pré-requis du projet 
-      - run: pip install -r requirements.txt
+      #Installation des dépendances et de pdoc
+      - name: Installer les dépendances
+        run: |
+          pip install -r requirements.txt
+          pip install pdoc
 
-      #On lance tous nos tests 
-      - run: pytest
+      #Exécution des tests automatisés
+      - name: Exécuter les tests
+        run: pytest
+
+      #Génération de la documentation HTML
+      - name: Generer la documentation
+        run: pdoc main regles -o site
+
+      #Publication de la documentation comme artefact
+      - name: Publier la documentation
+        uses: actions/upload-artifact@v4
+        with:
+          name: documentation-html
+          path: site/
+          if-no-files-found: error
+          

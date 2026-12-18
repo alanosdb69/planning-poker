@@ -1,0 +1,49 @@
+# Rétrospective
+
+## Partie A : rétrospective de sprint (séance 3, une demi-page)
+
+### Faits
+
+|US prévues|US terminées|Points prévus|Points réalisés (vélocité)|
+|-|-|-|-|
+|4|4|15|15|
+
+### Start / Stop / Continue
+
+Chacun écrit **seul 1 idée par colonne**, puis mise en commun.
+
+|Start (commencer à faire)|Stop (arrêter de faire)|Continue (continuer à faire)|
+|-|-|-|
+|Mieux répartir les tâches entre le binome|Attendre la fin du développement pour tester les fonctionnalités|Utiliser GitHub pour partager et suivre les modifications du code|
+|Faire des points régulierement sur l'avancement du projet|Reporter certaines difficultés techniques plutôt que les résoudre rapidement|Séparer le moteur de règles de l'interface utilisateur|
+|Prévoir davantage de temps pour vérifier les fonctionnalités avant leur intégration|Modifier plusieurs éléments simultanément sans vérifier leur fonctionnement|Utiliser les tests automatisés et l'intégration continue|
+
+### Actions pour le sprint suivant (2 maximum)
+
+|#|Action concrète et vérifiable|Comment saura-t-on qu'elle a été faite ?|
+|-|-|-|
+|1|Mettre en place la sauvegarde et le chargement d'une partie en cours|Une partie sauvegardée peut être rechargée avec les joueurs, les votes et les fonctionnalités déjà estimées|
+|2|Mettre en place l'export des estimations au format JSON|Un fichier JSON est généré avec les fonctionnalités, leurs estimations et la règle choisie|
+
+\---
+
+## Partie B : rétrospective de fin de projet (séance 4, 3 questions)
+
+### 1\. Estimation et réalité (3 US)
+
+|US|Estimation (points)|Temps réel passé|Commentaire|
+|-|-|-|-|
+|||||
+
+Conclusion sur l'estimation en difficulté (2 lignes) :
+
+### 2\. Une pratique
+
+Parmi la programmation par paires, les tests écrits avant le code, l'intégration continue et la revue croisée : **laquelle vous a été la plus utile, laquelle vous a le plus gênés ?** Pourquoi, avec un exemple précis de votre projet (3 lignes) :
+
+### 3\. L'IA
+
+* Tâches où elle a fait gagner du temps, et tâches où elle en a fait perdre (d'après `AI\_LOG.md`) :
+* Nombre de propositions rejetées ou corrigées :
+* Ce que nous ferions différemment :
+

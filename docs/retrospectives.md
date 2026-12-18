@@ -22,8 +22,15 @@ Chacun écrit **seul 1 idée par colonne**, puis mise en commun.
 
 |#|Action concrète et vérifiable|Comment saura-t-on qu'elle a été faite ?|
 |-|-|-|
-|1|Mettre en place la sauvegarde et le chargement d'une partie en cours|Une partie sauvegardée peut être rechargée avec les joueurs, les votes et les fonctionnalités déjà estimées|
+|1|Mettre en place la sauvegarde et le chargement d'une partie en cours|Une partie sauvegardée peut être rechargée avec les joueurs, la règle choisie, le backlog, les fonctionnalités déjà estimées et la fonctionnalité en cours|
 |2|Mettre en place l'export des estimations au format JSON|Un fichier JSON est généré avec les fonctionnalités, leurs estimations et la règle choisie|
+
+
+### Exécution du pipeline CI
+
+La documentation est générée automatiquement par GitHub Actions et publiée comme artefact.
+
+[Lien vers l'exécution réussie du pipeline CI](https://github.com/alanosdb69/planning-poker/actions/runs/50313369203)
 
 \---
 

@@ -40,7 +40,7 @@ jobs:
 
       #Génération de la documentation HTML
       - name: Generer la documentation
-        run: pdoc main regles -o site
+        run: pdoc ./main.py ./regles.py -o site
 
       #Publication de la documentation comme artefact
       - name: Publier la documentation

@@ -5,7 +5,7 @@ from src.regles import evaluer_votes
 
 CARTES_VALIDES = {"0", "1", "2", "3", "5", "8", "13", "20", "40", "100", "?", "café"}
 
-DOSSIER_PROJET = os.path.dirname(os.path.abspath(__file__))
+DOSSIER_PROJET = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FICHIER_BACKLOG = os.path.join(DOSSIER_PROJET, "exemples", "backlog.json")
 FICHIER_SAUVEGARDE = os.path.join(DOSSIER_PROJET, "sauvegarde_partie.json")
 FICHIER_EXPORT = os.path.join(DOSSIER_PROJET, "export_estimations.json")

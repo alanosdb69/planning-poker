@@ -1,0 +1,26 @@
+{
+    "joueurs": [
+        "A",
+        "B"
+    ],
+    "regle": "strict",
+    "backlog": {
+        "projet": "Bibliothèque en ligne",
+        "fonctionnalites": [
+            {
+                "id": "F1",
+                "titre": "Rechercher un livre par titre",
+                "estimation": 1
+            },
+            {
+                "id": "F2",
+                "titre": "Emprunter un livre disponible"
+            },
+            {
+                "id": "F3",
+                "titre": "Recevoir un rappel avant la date de retour"
+            }
+        ]
+    },
+    "index_courant": 1
+}

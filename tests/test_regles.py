@@ -1,4 +1,4 @@
-from regles import evaluer_votes
+from src.regles import evaluer_votes
 
 
 def test_CA_02_1_strict_tour_1_unanimite():

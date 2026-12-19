@@ -36,11 +36,12 @@ jobs:
 
       #Exécution des tests automatisés
       - name: Exécuter les tests
-        run: pytest
+        run: python -m pytest
+
 
       #Génération de la documentation HTML
       - name: Generer la documentation
-        run: pdoc ./main.py ./regles.py -o site
+        run: pdoc ./src/main.py ./src/regles.py -o site
 
       #Publication de la documentation comme artefact
       - name: Publier la documentation

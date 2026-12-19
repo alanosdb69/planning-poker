@@ -1,7 +1,7 @@
 import json
 import os
 from getpass import getpass
-from regles import evaluer_votes
+from src.regles import evaluer_votes
 
 CARTES_VALIDES = {"0", "1", "2", "3", "5", "8", "13", "20", "40", "100", "?", "café"}
 
